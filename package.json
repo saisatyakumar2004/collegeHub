@@ -1,0 +1,24 @@
+{
+  "name": "college-discovery-platform",
+  "version": "1.0.0",
+  "description": "College Discovery Platform - MERN Stack",
+  "main": "server/src/index.js",
+  "scripts": {
+    "start": "pm2 start ecosystem.config.js",
+    "stop": "pm2 stop all",
+    "restart": "pm2 restart all",
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "cd server && npm run dev",
+    "client:dev": "cd client && npm start",
+    "server:install": "cd server && npm install",
+    "client:install": "cd client && npm install",
+    "install-all": "npm run server:install && npm run client:install",
+    "logs": "pm2 logs"
+  },
+  "keywords": ["college", "discovery", "comparison", "education"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
